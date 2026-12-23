@@ -304,8 +304,8 @@ Result quickCheckOutput(
     Result ret;
     ret.result = QC_SUCCESS;
     ret.numTests = numSuccess;
-    ret.labels = labels;
-    ret.seed = seed;
+    ret.labels = std::move(labels);
+    ret.seed = std::move(seed);
     return ret;
   } else {
     out << "*** Failed! Expected failure but passed " << numSuccess << " tests";

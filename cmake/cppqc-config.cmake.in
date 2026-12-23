@@ -3,3 +3,5 @@
 #
 #  Distributed under the MIT Software License. (See accompanying
 #  file LICENSE or copy at https://opensource.org/licenses/MIT)
+@PACKAGE_INIT@
+include("${CMAKE_CURRENT_LIST_DIR}/cppqcTargets.cmake")
