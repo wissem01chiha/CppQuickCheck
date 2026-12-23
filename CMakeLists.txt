@@ -33,9 +33,10 @@ if(CPPQC_USE_BOOST)
     find_package(Boost REQUIRED)
 endif()
 
+enable_testing()
+
 # "catch" based unit tests
 if(CPPQC_TESTING)
-  enable_testing()
   add_subdirectory(test)
 endif()
 
